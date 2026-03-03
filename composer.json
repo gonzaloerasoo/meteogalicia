@@ -1,0 +1,25 @@
+{
+    "name": "gonzaloerasoo/meteogalicia-apiv5",
+    "description": "Small API to get rain amount in Galicia from Meteogalicia using API v5",
+    "type": "library",
+    "require": {
+        "php-curl-class/php-curl-class": "^12.0",
+        "ixudra/curl": "^6.23"
+    },
+    "require-dev": {
+        "php-curl-class/php-curl-class": "^12.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Gonzaloerasoo\\MeteogaliciaApiv5\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Gonzalo Eraso Lorenzo",
+            "email": "gonzaloeraso6@gmail.com"
+        }
+    ],
+    "minimun-stability": "beta"
+}
